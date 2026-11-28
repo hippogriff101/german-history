@@ -71,7 +71,11 @@ ul {
     background-color: var(--blue);
 }
 
-.lesson:nth-child(even) {
+.lessons > h3 {
+    grid-column: 1 / -1;
+}
+
+.lesson:nth-of-type(even) {
     background-color: var(--pink);
 }
 

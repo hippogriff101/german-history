@@ -2,8 +2,11 @@
 {% block content %}
 <div class="lessons">
     {% for lesson in lessons %}
+        {% if loop.first or lesson.heading != loop.previtem.heading %}
+            <h3>{{ lesson.heading }}</h3>
+        {% endif %}
         <div class="lesson">
-        <h3>{{ lesson.name }}</h2>
+        <h3>{{ lesson.name }}</h3>
         <p>{{ lesson.description }}</p>
         <a href="{{ lesson.url }}">Go to Lesson</a>
         </div>

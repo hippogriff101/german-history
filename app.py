@@ -5,83 +5,103 @@ app = Flask(__name__)
 lessons = [
     {
         "name": "Kaiser Wilhelm II",
-        "url": "/kaiser"
+        "url": "/kaiser",
+        "heading": "Half Term 1"
     },
     {
         "name": "German society and economy in 1890",
-        "url": "/society"
+        "url": "/society",
+        "heading": "Half Term 1"
     },
     {
         "name": "Domestic reforms, Weltpolitik and the Naval Laws",
-        "url": "/weltpolitik"
+        "url": "/weltpolitik",
+        "heading": "Half Term 1"
     },
     {
         "name": "The impact of the First World War",
-        "url": "/ww1"
+        "url": "/ww1",
+        "heading": "Half Term 1"
     },
     {
         "name": "The Weimar Constitution",
-        "url": "/weimar"
+        "url": "/weimar",
+        "heading": "Half Term 1"
     },
     {
         "name": "Political opposition and the Treaty of Versailles",
-        "url": "/opposition"
+        "url": "/opposition",
+        "heading": "Half Term 1"
     },
     {
         "name": "1923: Invasion of the Ruhr and hyperinflation",
-        "url": "/ruhr"
+        "url": "/ruhr",
+        "heading": "Half Term 1"
     },
     {
         "name": "The early Nazi Party and the Munich Putsch",
-        "url": "/munich"
+        "url": "/munich",
+        "heading": "Half Term 2"
     },
     {
         "name": "Stresemann and the 'Golden Years' (1924-29)",
-        "url": "/stresemann"
+        "url": "/stresemann",
+        "heading": "Half Term 2"
     },
     {
         "name": "Reorganising the Nazi Party: the 'Lean Years' (1924-28)",
-        "url": "/lean-years"
+        "url": "/lean-years",
+        "heading": "Half Term 2"
     },
     {
         "name": "The Great Depression and Nazi propaganda (1929-32)",
-        "url": "/depression"
+        "url": "/depression",
+        "heading": "Half Term 2"
     },
     {
         "name": "Political intrigue and Hitler becomes Chancellor (1930-33)",
-        "url": "/chancellor"
+        "url": "/chancellor",
+        "heading": "Half Term 2"
     },
     {
         "name": "The Reichstag Fire and the Enabling Act (1933)",
-        "url": "/reichstag-fire"
+        "url": "/reichstag-fire",
+        "heading": "Half Term 2"
     },
     {
         "name": "The Night of the Long Knives, Hindenburg and the Oath of Loyalty (1934)",
-        "url": "/long-knives"
+        "url": "/long-knives",
+        "heading": "Half Term 2"
     },
     {
         "name": "Keeping control: propaganda, the media and the police state",
-        "url": "/control"
+        "url": "/control",
+        "heading": "Half Term 2"
     },
     {
         "name": "How the Nazis controlled women",
-        "url": "/women"
+        "url": "/women",
+        "heading": "Half Term 2"
     },
     {
         "name": "How the Nazis controlled young people",
-        "url": "/youth"
+        "url": "/youth",
+        "heading": "Half Term 2"
     },
     {
         "name": "Workers and the economy under the Nazis",
-        "url": "/economy"
+        "url": "/economy",
+        "heading": "Half Term 2"
     },
     {
         "name": "How the Nazis controlled the Church",
-        "url": "/church"
+        "url": "/church",
+        "heading": "Half Term 2"
     },
     {
         "name": "Who the Nazis persecuted",
-        "url": "/persecution"
+        "url": "/persecution",
+        "heading": "Half Term 2"
     },
 ]
 
