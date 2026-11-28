@@ -2,7 +2,7 @@
 
 I had a GCSE revision guide handy so decided to turn it into a Flask website that is not slop (**cough cough*, B\*tes\*ze).
 
-This is a simple Flask Application that renders some HTML files about Germany from 1980s to just before Hitler becomes Chancellor. This information was taken from my schools GCSE Democracy and Dictatorship Revision Guide and actual Lesson Plans. The content is all written by my teacher but has been merged into the following files by a mix of hand moving, autoamtion (word to html w/ pyhton) and Claude.
+This is a simple Flask Application that renders some HTML files about Germany from 1890 to Nazi Germany (up to lesson 18: propaganda, the Church, women, young people, the economy and persecution). This information was taken from my schools GCSE Democracy and Dictatorship Revision Guide and actual Lesson Plans. The content is all written by my teacher but has been merged into the following files by a mix of hand moving, autoamtion (word to html w/ pyhton) and Claude.
 
 ## Screenshot
 

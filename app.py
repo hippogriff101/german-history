@@ -47,6 +47,42 @@ lessons = [
         "name": "The Great Depression and Nazi propaganda (1929-32)",
         "url": "/depression"
     },
+    {
+        "name": "Political intrigue and Hitler becomes Chancellor (1930-33)",
+        "url": "/chancellor"
+    },
+    {
+        "name": "The Reichstag Fire and the Enabling Act (1933)",
+        "url": "/reichstag-fire"
+    },
+    {
+        "name": "The Night of the Long Knives, Hindenburg and the Oath of Loyalty (1934)",
+        "url": "/long-knives"
+    },
+    {
+        "name": "Keeping control: propaganda, the media and the police state",
+        "url": "/control"
+    },
+    {
+        "name": "How the Nazis controlled women",
+        "url": "/women"
+    },
+    {
+        "name": "How the Nazis controlled young people",
+        "url": "/youth"
+    },
+    {
+        "name": "Workers and the economy under the Nazis",
+        "url": "/economy"
+    },
+    {
+        "name": "How the Nazis controlled the Church",
+        "url": "/church"
+    },
+    {
+        "name": "Who the Nazis persecuted",
+        "url": "/persecution"
+    },
 ]
 
 @app.context_processor
@@ -110,6 +146,49 @@ def lean_years():
 @app.route('/depression')
 def depression():
     return render_template('depression.html')
+
+# Lesson 12
+@app.route('/chancellor')
+def chancellor():
+    return render_template('chancellor.html')
+
+# Lesson 13
+@app.route('/reichstag-fire')
+def reichstag_fire():
+    return render_template('reichstag-fire.html')
+
+# Lesson 14
+@app.route('/long-knives')
+def long_knives():
+    return render_template('long-knives.html')
+
+# Lesson 15
+@app.route('/control')
+def control():
+    return render_template('control.html')
+
+# Lesson 16
+@app.route('/women')
+def women():
+    return render_template('women.html')
+
+@app.route('/youth')
+def youth():
+    return render_template('youth.html')
+
+# Lesson 17
+@app.route('/economy')
+def economy():
+    return render_template('economy.html')
+
+# Lesson 18
+@app.route('/church')
+def church():
+    return render_template('church.html')
+
+@app.route('/persecution')
+def persecution():
+    return render_template('persecution.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
